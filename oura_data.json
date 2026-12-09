@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-09T02:23:33Z",
+  "updated": "2026-12-09T16:13:43Z",
   "today": {
     "date": "2026-12-09",
     "readiness": {
-      "score": 54,
-      "resting_hr": 19,
-      "hrv": 86,
-      "recovery": 36,
-      "temperature": 94
+      "score": 79,
+      "resting_hr": 88,
+      "hrv": 87,
+      "recovery": 67,
+      "temperature": 95
     },
     "sleep": {
-      "score": 40,
-      "total_sleep_s": 17,
-      "deep_sleep_s": 55,
-      "rem_sleep_s": 8,
+      "score": 69,
+      "total_sleep_s": 60,
+      "deep_sleep_s": 96,
+      "rem_sleep_s": 32,
       "efficiency": null,
       "latency": null,
       "timing": null
