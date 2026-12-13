@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-12T23:53:16Z",
+  "updated": "2026-12-13T12:46:24Z",
   "today": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "readiness": {
-      "score": 82,
-      "resting_hr": 73,
-      "hrv": 78,
-      "recovery": 91,
+      "score": 89,
+      "resting_hr": 96,
+      "hrv": 84,
+      "recovery": 69,
       "temperature": 100
     },
     "sleep": {
-      "score": 90,
-      "total_sleep_s": 100,
+      "score": 81,
+      "total_sleep_s": 98,
       "deep_sleep_s": 96,
-      "rem_sleep_s": 75,
+      "rem_sleep_s": 85,
       "efficiency": null,
       "latency": null,
       "timing": null
@@ -21,37 +21,6 @@
     "workouts": []
   },
   "history": [
-    {
-      "date": "2026-11-29",
-      "readiness": {
-        "score": 87,
-        "resting_hr": 100,
-        "hrv": 57,
-        "recovery": 100,
-        "temperature": 97
-      },
-      "sleep": {
-        "score": 83,
-        "total_sleep_s": 91,
-        "deep_sleep_s": 95,
-        "rem_sleep_s": 47,
-        "efficiency": null,
-        "latency": null,
-        "timing": null
-      },
-      "activity": {
-        "score": 55,
-        "active_calories": 231,
-        "total_calories": 2273,
-        "steps": 5234,
-        "equivalent_walking_distance": 4154,
-        "meters_to_target": 6300,
-        "high_activity": 0,
-        "medium_activity": 360,
-        "low_activity": 15660,
-        "sedentary": 33300
-      }
-    },
     {
       "date": "2026-11-30",
       "readiness": {
@@ -422,6 +391,37 @@
         "medium_activity": 1200,
         "low_activity": 14400,
         "sedentary": 32400
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "readiness": {
+        "score": 82,
+        "resting_hr": 73,
+        "hrv": 78,
+        "recovery": 91,
+        "temperature": 100
+      },
+      "sleep": {
+        "score": 90,
+        "total_sleep_s": 100,
+        "deep_sleep_s": 96,
+        "rem_sleep_s": 75,
+        "efficiency": null,
+        "latency": null,
+        "timing": null
+      },
+      "activity": {
+        "score": 74,
+        "active_calories": 206,
+        "total_calories": 2222,
+        "steps": 3423,
+        "equivalent_walking_distance": 3772,
+        "meters_to_target": 4800,
+        "high_activity": 0,
+        "medium_activity": 420,
+        "low_activity": 13500,
+        "sedentary": 32940
       }
     }
   ]
