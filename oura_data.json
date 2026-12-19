@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:38:15Z",
+  "updated": "2026-12-19T13:57:26Z",
   "today": {
     "date": "2026-12-19",
     "workouts": []
@@ -396,16 +396,16 @@
         "timing": null
       },
       "activity": {
-        "score": 85,
-        "active_calories": 465,
-        "total_calories": 2389,
+        "score": 89,
+        "active_calories": 637,
+        "total_calories": 2562,
         "steps": 7069,
-        "equivalent_walking_distance": 8223,
-        "meters_to_target": 1700,
-        "high_activity": 1140,
-        "medium_activity": 2700,
-        "low_activity": 7440,
-        "sedentary": 12540
+        "equivalent_walking_distance": 10800,
+        "meters_to_target": -1600,
+        "high_activity": 2640,
+        "medium_activity": 1620,
+        "low_activity": 7080,
+        "sedentary": 12480
       }
     }
   ]
