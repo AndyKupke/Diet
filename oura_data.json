@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:05:35Z",
+  "updated": "2026-12-19T07:38:15Z",
   "today": {
     "date": "2026-12-19",
     "workouts": []
@@ -396,10 +396,10 @@
         "timing": null
       },
       "activity": {
-        "score": 81,
+        "score": 85,
         "active_calories": 465,
         "total_calories": 2389,
-        "steps": 6991,
+        "steps": 7069,
         "equivalent_walking_distance": 8223,
         "meters_to_target": 1700,
         "high_activity": 1140,
