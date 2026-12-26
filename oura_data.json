@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-26T05:21:00Z",
+  "updated": "2026-12-26T12:43:21Z",
   "today": {
     "date": "2026-12-26",
+    "readiness": {
+      "score": 94,
+      "resting_hr": 100,
+      "hrv": 93,
+      "recovery": 100,
+      "temperature": 100
+    },
+    "sleep": {
+      "score": 87,
+      "total_sleep_s": 96,
+      "deep_sleep_s": 95,
+      "rem_sleep_s": 60,
+      "efficiency": null,
+      "latency": null,
+      "timing": null
+    },
     "workouts": []
   },
   "history": [
@@ -363,6 +379,22 @@
     },
     {
       "date": "2026-12-25",
+      "readiness": {
+        "score": 89,
+        "resting_hr": 94,
+        "hrv": 93,
+        "recovery": 49,
+        "temperature": 100
+      },
+      "sleep": {
+        "score": 84,
+        "total_sleep_s": 85,
+        "deep_sleep_s": 96,
+        "rem_sleep_s": 95,
+        "efficiency": null,
+        "latency": null,
+        "timing": null
+      },
       "activity": {
         "score": 67,
         "active_calories": 280,
