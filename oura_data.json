@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-28T00:48:19Z",
+  "updated": "2026-12-28T07:53:36Z",
   "today": {
     "date": "2026-12-28",
+    "readiness": {
+      "score": 84,
+      "resting_hr": 86,
+      "hrv": 92,
+      "recovery": 100,
+      "temperature": 100
+    },
+    "sleep": {
+      "score": 89,
+      "total_sleep_s": 99,
+      "deep_sleep_s": 83,
+      "rem_sleep_s": 70,
+      "efficiency": null,
+      "latency": null,
+      "timing": null
+    },
     "workouts": []
   },
   "history": [
@@ -380,16 +396,16 @@
         "timing": null
       },
       "activity": {
-        "score": 75,
-        "active_calories": 58,
-        "total_calories": 1901,
-        "steps": 913,
-        "equivalent_walking_distance": 977,
-        "meters_to_target": 7700,
+        "score": 79,
+        "active_calories": 289,
+        "total_calories": 2332,
+        "steps": 5218,
+        "equivalent_walking_distance": 5247,
+        "meters_to_target": 3200,
         "high_activity": 0,
-        "medium_activity": 0,
-        "low_activity": 4020,
-        "sedentary": 9120
+        "medium_activity": 780,
+        "low_activity": 15960,
+        "sedentary": 29640
       }
     }
   ]
