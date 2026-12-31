@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-31T02:21:40Z",
+  "updated": "2026-12-31T10:26:53Z",
   "today": {
     "date": "2026-12-31",
+    "readiness": {
+      "score": 88,
+      "resting_hr": 93,
+      "hrv": 94,
+      "recovery": 64,
+      "temperature": 100
+    },
+    "sleep": {
+      "score": 82,
+      "total_sleep_s": 81,
+      "deep_sleep_s": 94,
+      "rem_sleep_s": 61,
+      "efficiency": null,
+      "latency": null,
+      "timing": null
+    },
     "workouts": []
   },
   "history": [
