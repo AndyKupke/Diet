@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:09:46Z",
+  "updated": "2027-01-01T07:58:31Z",
   "today": {
     "date": "2027-01-01",
     "workouts": []
@@ -380,16 +380,16 @@
         "timing": null
       },
       "activity": {
-        "score": 85,
-        "active_calories": 563,
-        "total_calories": 2716,
-        "steps": 9461,
-        "equivalent_walking_distance": 10813,
-        "meters_to_target": -100,
+        "score": 84,
+        "active_calories": 588,
+        "total_calories": 2756,
+        "steps": 9859,
+        "equivalent_walking_distance": 11290,
+        "meters_to_target": -600,
         "high_activity": 60,
-        "medium_activity": 2820,
-        "low_activity": 24060,
-        "sedentary": 35160
+        "medium_activity": 2880,
+        "low_activity": 25440,
+        "sedentary": 35640
       }
     }
   ]
