@@ -1,41 +1,10 @@
 {
-  "updated": "2027-01-01T22:37:48Z",
+  "updated": "2027-01-02T03:13:13Z",
   "today": {
-    "date": "2027-01-01",
-    "readiness": {
-      "score": 81,
-      "resting_hr": 83,
-      "hrv": 90,
-      "recovery": 44,
-      "temperature": 100
-    },
-    "sleep": {
-      "score": 74,
-      "total_sleep_s": 71,
-      "deep_sleep_s": 87,
-      "rem_sleep_s": 88,
-      "efficiency": null,
-      "latency": null,
-      "timing": null
-    },
+    "date": "2027-01-02",
     "workouts": []
   },
   "history": [
-    {
-      "date": "2026-12-19",
-      "activity": {
-        "score": 83,
-        "active_calories": 186,
-        "total_calories": 2241,
-        "steps": 3026,
-        "equivalent_walking_distance": 3096,
-        "meters_to_target": 5200,
-        "high_activity": 0,
-        "medium_activity": 360,
-        "low_activity": 13440,
-        "sedentary": 39540
-      }
-    },
     {
       "date": "2026-12-20",
       "readiness": {
@@ -406,6 +375,37 @@
         "medium_activity": 4260,
         "low_activity": 25020,
         "sedentary": 36360
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "readiness": {
+        "score": 81,
+        "resting_hr": 83,
+        "hrv": 90,
+        "recovery": 44,
+        "temperature": 100
+      },
+      "sleep": {
+        "score": 74,
+        "total_sleep_s": 71,
+        "deep_sleep_s": 87,
+        "rem_sleep_s": 88,
+        "efficiency": null,
+        "latency": null,
+        "timing": null
+      },
+      "activity": {
+        "score": 83,
+        "active_calories": 67,
+        "total_calories": 1877,
+        "steps": 964,
+        "equivalent_walking_distance": 1261,
+        "meters_to_target": 7500,
+        "high_activity": 0,
+        "medium_activity": 180,
+        "low_activity": 2760,
+        "sedentary": 5160
       }
     }
   ]
